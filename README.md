@@ -58,9 +58,9 @@ A source-built, multi-arch, continuously rebuilt **Debian 13 (`trixie-slim`)** c
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 35.4 MB, arm64: 35.7 MB` |
-| Last verified build (UTC) | `2026-11-28` |
-| Published multi-arch digest | `dgcosenza/unbound@sha256:96303b1bd47aabd179cb9cf7f4a4a30ec96e338e8fd33c84d688180dc2c63d55` |
-| GHCR mirror | `ghcr.io/dgcosenza/unbound@sha256:96303b1bd47aabd179cb9cf7f4a4a30ec96e338e8fd33c84d688180dc2c63d55` |
+| Last verified build (UTC) | `2026-11-29` |
+| Published multi-arch digest | `dgcosenza/unbound@sha256:d5a7a5e25529474905ea5949d08b4153d86b49adf5420c829fbe06be7e4010ad` |
+| GHCR mirror | `ghcr.io/dgcosenza/unbound@sha256:d5a7a5e25529474905ea5949d08b4153d86b49adf5420c829fbe06be7e4010ad` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (17 upstream-unfixed) |
 
