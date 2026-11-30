@@ -23,7 +23,7 @@
 [![Last Commit](https://img.shields.io/github/last-commit/dgcosenza/unbound-docker?logo=github)](https://github.com/dgcosenza/unbound-docker/commits/main)
 [![Docker Pulls](https://img.shields.io/docker/pulls/dgcosenza/unbound?logo=docker&logoColor=white)](https://hub.docker.com/r/dgcosenza/unbound)
 [![Docker Image Size](https://img.shields.io/docker/image-size/dgcosenza/unbound/latest?logo=docker&logoColor=white)](https://hub.docker.com/r/dgcosenza/unbound)
-[![Registries: Docker Hub + GHCR](https://img.shields.io/badge/registries-Docker%20Hub%20%2B%20GHCR-2496ED?logo=docker&logoColor=white)](https://github.com/dgcosenza/unbound-docker/pkgs/container/unbound)
+[![Registries: Docker Hub + GHCR + GitLab](https://img.shields.io/badge/registries-Docker%20Hub%20%2B%20GHCR%20%2B%20GitLab-2496ED?logo=docker&logoColor=white)](https://github.com/dgcosenza/unbound-docker/pkgs/container/unbound)
 [![Packaging License: MIT](https://img.shields.io/badge/packaging-MIT-blue?logo=opensourceinitiative&logoColor=white)](https://github.com/dgcosenza/unbound-docker/blob/main/LICENSE)
 [![Upstream License](https://img.shields.io/badge/upstream-BSD--3--Clause-green?logo=opensourceinitiative&logoColor=white)](https://github.com/NLnetLabs/unbound/blob/master/LICENSE)
 [![GitHub Issues](https://img.shields.io/github/issues/dgcosenza/unbound-docker?logo=github)](https://github.com/dgcosenza/unbound-docker/issues)
@@ -33,6 +33,7 @@ A source-built, multi-arch, continuously rebuilt **Debian 13 (`trixie-slim`)** c
 
 - **Docker Hub:** [`dgcosenza/unbound`](https://hub.docker.com/r/dgcosenza/unbound)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/unbound`](https://github.com/dgcosenza/unbound-docker/pkgs/container/unbound) (identical signed multi-arch digest)
+- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/unbound`](https://gitlab.com/dgcosenza/containers/container_registry) (identical signed digest)
 - **Source Repository:** [`dgcosenza/unbound-docker`](https://github.com/dgcosenza/unbound-docker)
 - **Upstream Application:** [`NLnetLabs/unbound`](https://github.com/NLnetLabs/unbound) & [`NLnetLabs/ldns`](https://github.com/NLnetLabs/ldns) (`BSD-3-Clause`)
 
@@ -61,6 +62,7 @@ A source-built, multi-arch, continuously rebuilt **Debian 13 (`trixie-slim`)** c
 | Last verified build (UTC) | `2026-11-30` |
 | Published multi-arch digest | `dgcosenza/unbound@sha256:f3bc79d921519fae35b9f1ea4402ac39295d1f72ac0c0e91dc5b7ca53b271198` |
 | GHCR mirror | `ghcr.io/dgcosenza/unbound@sha256:f3bc79d921519fae35b9f1ea4402ac39295d1f72ac0c0e91dc5b7ca53b271198` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/unbound@sha256:f3bc79d921519fae35b9f1ea4402ac39295d1f72ac0c0e91dc5b7ca53b271198` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (17 upstream-unfixed) |
 
