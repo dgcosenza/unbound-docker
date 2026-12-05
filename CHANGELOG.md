@@ -6,6 +6,15 @@ All notable changes to this image are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and image tags track
 the upstream NLnet Labs Unbound release version.
 
+## [1.26.2] - 2026-12-05
+
+### Automated Daily Build
+- Verified components: Unbound `1.26.2`, ldns `1.9.2`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- CVEs resolved since previous scan: `CVE-2026-107494`, `CVE-2026-124709`.
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/unbound@sha256:77646e360333fa4afeeddbcdf0d3e732a1e596c6414a3b77d12e908550a84350` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [1.26.2] - 2026-12-04
 
 ### Automated Daily Build
