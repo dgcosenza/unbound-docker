@@ -6,6 +6,20 @@ All notable changes to this image are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and image tags track
 the upstream NLnet Labs Unbound release version.
 
+## [1.26.3] - 2026-12-09
+
+### Automated Daily Build
+- Verified components: Unbound `1.26.3`, ldns `1.9.2`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Unbound 1.26.3
+  - This release has a number of security fixes.
+  - The release is signed with the OpenPGP software signing key that is
+  - in use since Jan 1st 2026:
+  - ```
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (16 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/unbound@sha256:628bd319ee4cce6e05bb0fc207524186359de11b624f7d20c66004be7e28934a` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [1.26.2] - 2026-12-08
 
 ### Automated Daily Build
