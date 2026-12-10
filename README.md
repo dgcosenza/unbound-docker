@@ -59,19 +59,12 @@ A source-built, multi-arch, continuously rebuilt **Debian 13 (`trixie-slim`)** c
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 35.4 MB, arm64: 35.7 MB` |
-| Last verified build (UTC) | `2026-12-09` |
-| Published multi-arch digest | `dgcosenza/unbound@sha256:628bd319ee4cce6e05bb0fc207524186359de11b624f7d20c66004be7e28934a` |
-| GHCR mirror | `ghcr.io/dgcosenza/unbound@sha256:628bd319ee4cce6e05bb0fc207524186359de11b624f7d20c66004be7e28934a` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/unbound@sha256:628bd319ee4cce6e05bb0fc207524186359de11b624f7d20c66004be7e28934a` |
+| Last verified build (UTC) | `2026-12-10` |
+| Published multi-arch digest | `dgcosenza/unbound@sha256:46eed9eeb6c6bfd3be9689392ad6ca311aac722082ee82f992c10be704633008` |
+| GHCR mirror | `ghcr.io/dgcosenza/unbound@sha256:46eed9eeb6c6bfd3be9689392ad6ca311aac722082ee82f992c10be704633008` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/unbound@sha256:46eed9eeb6c6bfd3be9689392ad6ca311aac722082ee82f992c10be704633008` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (16 upstream-unfixed) |
-
-**Recent upstream changes:**
-- Unbound 1.26.3
-- This release has a number of security fixes.
-- The release is signed with the OpenPGP software signing key that is
-- in use since Jan 1st 2026:
-- ```
 
 Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-137992`, `CVE-2026-16742` (+6 more in CI artifacts).
 <!-- versions:end -->
