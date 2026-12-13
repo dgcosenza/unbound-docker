@@ -53,11 +53,11 @@ docker exec "$NAME" sh -c '
 '
 
 echo "== verify recursive resolution and DNSSEC validation"
-docker exec "$NAME" drill -Q @127.0.0.1 nlnetlabs.nl | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$'
-docker exec "$NAME" drill -D @127.0.0.1 nlnetlabs.nl | grep -q 'flags:.* ad'
+docker exec "$NAME" drill -Q @127.0.0.1 nlnetlabs.nl | grep -E '^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$' >/dev/null
+docker exec "$NAME" drill -D @127.0.0.1 nlnetlabs.nl | grep 'flags:.* ad' >/dev/null
 
 echo "== verify DNSSEC rejects bogus domain with SERVFAIL"
-docker exec "$NAME" drill @127.0.0.1 dnssec-failed.org | grep -q 'rcode: SERVFAIL'
+docker exec "$NAME" drill @127.0.0.1 dnssec-failed.org | grep 'rcode: SERVFAIL' >/dev/null
 
 echo "== verify binary versions and config check"
 docker exec "$NAME" unbound -V | head -n 4
