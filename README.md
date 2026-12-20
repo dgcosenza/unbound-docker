@@ -29,6 +29,7 @@
 [![Upstream License](https://img.shields.io/badge/upstream-BSD--3--Clause-green?logo=opensourceinitiative&logoColor=white)](https://github.com/NLnetLabs/unbound/blob/master/LICENSE)
 [![GitHub Issues](https://img.shields.io/github/issues/dgcosenza/unbound-docker?logo=github)](https://github.com/dgcosenza/unbound-docker/issues)
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
+[![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
 A source-built, multi-arch, continuously rebuilt **Debian 13 (`trixie-slim`)** container image of [NLnet Labs Unbound](https://nlnetlabs.nl/projects/unbound/about/) and [ldns](https://nlnetlabs.nl/projects/ldns/about/) (`drill`), maintained by **Daniel G. Cosenza from FNX Labs**.
 
@@ -82,6 +83,8 @@ Identical multi-arch OCI digests are published to **Docker Hub** (`dgcosenza/unb
 | `sha-<short>` | **Immutable** | Packaging repository Git commit tag. |
 | `<version>` (e.g. `1.26.2`) | Moving | Latest verified Debian 13 security rebuild of that Unbound release. |
 | `latest` | Moving | Latest verified build tracking the newest official Unbound release. |
+
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin by immutable digest:
 
