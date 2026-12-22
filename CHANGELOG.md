@@ -12,9 +12,8 @@ the upstream NLnet Labs Unbound release version.
 - Verified components: Unbound `1.26.3`, ldns `1.9.2`, Base OS `Debian 13.8 (trixie-slim)`.
 - Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
 - Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
-- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (20 upstream-unfixed).
-- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/unbound@sha256:188b0fce17e6666839a0b3f98aa54472ceecf8960a27394324532857030a03ac` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
-
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (21 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/unbound@sha256:ded4b6acb0140191f3a0f7126397f57ca18466c27afb8cca1a36fdbc93e6e2d9` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
 ## [1.26.3] - 2026-12-21
 
 ### Automated Daily Build
