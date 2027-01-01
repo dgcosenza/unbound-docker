@@ -1,1 +1,1 @@
-Hardened Debian 13 build of NLnet Labs Unbound DNS resolver, drop-in for klutchell/unbound.
+Unbound validating recursive DNSSEC resolver for private local DNS. Hardened Debian 13, 0 CVEs.
