@@ -31,6 +31,8 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
+> **What it is for (Networking, DNS & VPN):** Validating recursive DNS resolver with DNSSEC verification and local caching that queries root nameservers directly for privacy without relying on third-party DNS providers.
+
 A source-built, multi-arch, continuously rebuilt **Debian 13 (`trixie-slim`)** container image of [NLnet Labs Unbound](https://nlnetlabs.nl/projects/unbound/about/) and [ldns](https://nlnetlabs.nl/projects/ldns/about/) (`drill`), maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/unbound`](https://hub.docker.com/r/dgcosenza/unbound)
@@ -84,7 +86,7 @@ Identical multi-arch OCI digests are published to **Docker Hub** (`dgcosenza/unb
 | `<version>` (e.g. `1.26.2`) | Moving | Latest verified Debian 13 security rebuild of that Unbound release. |
 | `latest` | Moving | Latest verified build tracking the newest official Unbound release. |
 
-**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays - see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin by immutable digest:
 
@@ -298,8 +300,8 @@ docker buildx build \
 
 This repository follows a clear packaging-vs-upstream license split:
 
-- **Container packaging, default configuration, CI workflows, scripts, and documentation (`packaging: MIT`):** Licensed under the [MIT License](https://github.com/dgcosenza/unbound-docker/blob/main/LICENSE) — copyright **Daniel G. Cosenza from FNX Labs**.
-- **Bundled upstream software — NLnet Labs Unbound & ldns (`upstream: BSD-3-Clause`):** Copyright NLnet Labs and contributors — licensed under the [3-Clause BSD License](https://github.com/NLnetLabs/unbound/blob/master/LICENSE).
+- **Container packaging, default configuration, CI workflows, scripts, and documentation (`packaging: MIT`):** Licensed under the [MIT License](https://github.com/dgcosenza/unbound-docker/blob/main/LICENSE) - copyright **Daniel G. Cosenza from FNX Labs**.
+- **Bundled upstream software - NLnet Labs Unbound & ldns (`upstream: BSD-3-Clause`):** Copyright NLnet Labs and contributors - licensed under the [3-Clause BSD License](https://github.com/NLnetLabs/unbound/blob/master/LICENSE).
 
 Full notices are preserved inside the image (`/usr/share/doc/unbound-notices/`) and in [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/unbound-docker/blob/main/THIRD-PARTY-NOTICES.md).
 
@@ -308,5 +310,5 @@ Full notices are preserved inside the image (`/usr/share/doc/unbound-notices/`) 
 ## Credits
 
 - [NLnet Labs Unbound](https://github.com/NLnetLabs/unbound) and [NLnet Labs ldns](https://nlnetlabs.nl/projects/ldns/about/)
-- [klutchell/unbound-docker](https://github.com/klutchell/unbound-docker) — path and feature conventions preserved for drop-in compatibility
+- [klutchell/unbound-docker](https://github.com/klutchell/unbound-docker) - path and feature conventions preserved for drop-in compatibility
 - Container packaging, CI, and documentation: maintained by **Daniel G. Cosenza from FNX Labs** ([dgcosenza](https://github.com/dgcosenza))
